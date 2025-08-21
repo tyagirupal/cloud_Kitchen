@@ -1,0 +1,42 @@
+    .auth-card{
+        height: 100vh;
+        /* background: url('../../assets/image.png') no-repeat center center; */
+    }
+    .head{
+        position: absolute;
+        top: 50%;
+        left: 20%;
+        font-family: 'Mukta', sans-serif;       
+        font-size: 4rem;                       
+        color: #5d3100;                        
+        font-weight: 700;                       
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);  
+        margin: 0;
+    }
+
+
+
+    .bansuri-overlay {
+        position: absolute;
+        top: 41%;
+        left: 13%;
+        width: 24%;
+        height: auto;
+        pointer-events: none;
+        z-index: 1;
+        }
+    .img_cont{
+        height: 100%;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .nav{
+        width: 100%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+    }

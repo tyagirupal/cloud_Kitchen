@@ -1,0 +1,23 @@
+<div class="login-container">
+  <div class="login-card animate-fade-in">
+    <h2 class="login-title">SignUp</h2>
+
+    <form (ngSubmit)="onSubmit()">
+      <div class="form-group signUpForm">
+        <!-- <label for="email">Enter your full name</label> -->
+        <input type="text" id="full_name" formControlName="email" placeholder="Enter your full name" />
+        <input type="text" id="address" formControlName="email" placeholder="Enter your address" />
+        <input type="number" id="number" formControlName="email" placeholder="Enter your phone number" />
+        <input type="password" id="password" formControlName="password" placeholder="Enter the password" />
+        <input type="password" id="password" formControlName="password" placeholder="Re-enter the password" />
+      </div>
+
+
+      <button type="submit" [disabled]="SignUpForm.invalid">SignUp</button>
+    </form>
+
+    <p class="signup-link">
+      Already have an account? <a routerLink="/auth/login">Login</a>
+    </p>
+  </div>
+</div>

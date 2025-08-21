@@ -1,0 +1,45 @@
+<div class="menu-container">
+  <h2 class="menu-title">Our Menu</h2>
+
+  <div class="menu-tabs">
+    <button (click)="showCategory('breakfast')" [class.active]="activeCategory === 'breakfast'">Breakfast</button>
+    <button (click)="showCategory('lunch')" [class.active]="activeCategory === 'lunch'">Lunch</button>
+    <button (click)="showCategory('dinner')" [class.active]="activeCategory === 'dinner'">Dinner</button>
+    <button (click)="showCategory('sweets')" [class.active]="activeCategory === 'sweets'">Sweets</button>
+  </div>
+
+  <div class="menu-items">
+    <!-- Breakfast Section -->
+    <div *ngIf="activeCategory === 'breakfast'" class="menu-grid">
+      <div class="menu-card" *ngFor="let item of breakfastItems">
+        <img [src]="item.image" alt="{{ item.name }}" />
+        <h3>{{ item.name }}</h3>
+      </div>
+    </div>
+
+    <!-- Lunch Section -->
+    <div *ngIf="activeCategory === 'lunch'" class="menu-grid">
+      <div class="menu-card" *ngFor="let item of lunchItems">
+        <img [src]="item.image" alt="{{ item.name }}" />
+        <h3>{{ item.name }}</h3>
+      </div>
+    </div>
+
+    <!-- Dinner Section -->
+    <div *ngIf="activeCategory === 'dinner'" class="menu-grid">
+      <div class="menu-card" *ngFor="let item of dinnerItems">
+        <img [src]="item.image" alt="{{ item.name }}" />
+        <h3>{{ item.name }}</h3>
+      </div>
+    </div>
+
+    <!-- Sweets Section -->
+    <div *ngIf="activeCategory === 'sweets'" class="menu-grid">
+      <div class="menu-card" *ngFor="let item of sweetsItems">
+        <img [src]="item.image" alt="{{ item.name }}" />
+        <h3>{{ item.name }}</h3>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- <img src="../../assets/fry_rayta.jpg" alt=""> -->
